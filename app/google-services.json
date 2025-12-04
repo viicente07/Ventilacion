@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318604345086",
+    "project_id": "ventilacionapp-18dd8",
+    "storage_bucket": "ventilacionapp-18dd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318604345086:android:022d7630c01cb22dd46faf",
+        "android_client_info": {
+          "package_name": "com.example.ventilacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5oRryeL5SoQBAkbpd1mMaait1I1FBnVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
